@@ -2,7 +2,7 @@
 
 > ⚠️ **Work in progress** ⚠️
 
-Web application built with ASP.NET for the backend API and React for the frontend user interface. The project utilizes Tailwind CSS for a utility-first approach to styling. Styled with Tailwind CSS.
+Web application built with ASP.NET for the backend API and React for the frontend user interface. Styled with Tailwind CSS.
 
 ## 🚀 Features
 
