@@ -1,0 +1,18 @@
+import { createContext, useContext } from 'react';
+
+interface AuthContextInterface {
+    loading: boolean;
+    email: string;
+    refresh: () => Promise<void>;
+};
+
+export const AuthContext = createContext<AuthContextInterface | undefined>(undefined);
+
+export const useAuthContext = () => {
+    const context = useContext(AuthContext);
+
+    if (context === undefined) {
+        throw new Error("useAuthContext must be used within a AuthProvider");
+    }
+    return context;
+};
